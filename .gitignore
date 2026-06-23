@@ -1,0 +1,10 @@
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.bak
+*.pdf
+preview-*.png
+tmp/
+tmp-trabalho6.txt
+bootstrap-test.css

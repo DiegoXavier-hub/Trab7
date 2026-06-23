@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Exercicio 1 do Trabalho 7 com exemplo Hello World em JavaScript.">
+    <title>Exercicio 1 - Hello World</title>
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div>
+                <h1>Exercicio 1</h1>
+                <p>Hello World em JavaScript</p>
+            </div>
+            <a class="back-link" href="../">Voltar</a>
+        </div>
+    </header>
+
+    <main class="container exercise-main">
+        <section class="work-panel" aria-labelledby="demo-title">
+            <h2 id="demo-title">Resultado da execucao</h2>
+            <p id="mensagem" class="output-box">Aguardando execucao do script.</p>
+        </section>
+
+        <section class="debug-panel" aria-labelledby="debug-title">
+            <h2 id="debug-title">Registro de depuracao</h2>
+            <img class="debug-image" src="../img/debug-ex1.svg" alt="Captura da pagina Hello World em modo de depuracao no navegador">
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Trabalho 7 - Exercicio 1</p>
+    </footer>
+
+    <script>
+        let texto = "Hello World!";
+        let paragrafo = document.querySelector("#mensagem");
+        paragrafo.textContent = texto;
+    </script>
+</body>
+</html>

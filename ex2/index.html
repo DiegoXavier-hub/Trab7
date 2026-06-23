@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Exercicio 2 do Trabalho 7 com tratamento de evento click em JavaScript.">
+    <title>Exercicio 2 - Evento Click</title>
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div>
+                <h1>Exercicio 2</h1>
+                <p>Tratamento de evento click</p>
+            </div>
+            <a class="back-link" href="../">Voltar</a>
+        </div>
+    </header>
+
+    <main class="container exercise-main">
+        <section class="work-panel" aria-labelledby="demo-title">
+            <h2 id="demo-title">Exemplo com campo e botao</h2>
+            <div class="form-row">
+                <div class="field">
+                    <label for="nome">Nome</label>
+                    <input id="nome" type="text" name="nome" value="Fulano">
+                </div>
+                <button type="button">Digite seu nome e clique aqui</button>
+            </div>
+            <p id="saida" aria-live="polite"></p>
+        </section>
+
+        <section class="debug-panel" aria-labelledby="debug-title">
+            <h2 id="debug-title">Registro de depuracao</h2>
+            <img class="debug-image" src="../img/debug-ex2.svg" alt="Captura da pagina do evento click em modo de depuracao no navegador">
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Trabalho 7 - Exercicio 2</p>
+    </footer>
+
+    <script>
+        const botao = document.querySelector("button");
+        botao.onclick = function () {
+            const campoNome = document.querySelector("input");
+            const parSaida = document.querySelector("p#saida");
+            parSaida.textContent = "Obrigado, " + campoNome.value;
+        };
+    </script>
+</body>
+</html>

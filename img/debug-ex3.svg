@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+    <title id="title">Depuracao do exercicio 3</title>
+    <desc id="desc">Representacao de uma janela do navegador com DevTools pausado no calculo de peso ideal.</desc>
+    <rect width="1200" height="720" fill="#eef2f5"/>
+    <rect x="54" y="54" width="1092" height="612" rx="10" fill="#ffffff" stroke="#c7d2da"/>
+    <rect x="54" y="54" width="1092" height="48" rx="10" fill="#20252b"/>
+    <circle cx="82" cy="78" r="7" fill="#e06464"/>
+    <circle cx="105" cy="78" r="7" fill="#e4b64a"/>
+    <circle cx="128" cy="78" r="7" fill="#67ba75"/>
+    <rect x="168" y="66" width="500" height="24" rx="12" fill="#303841"/>
+    <text x="188" y="83" fill="#dbe3e9" font-family="Arial, Helvetica, sans-serif" font-size="13">ex3/index.html</text>
+    <rect x="54" y="102" width="1092" height="224" fill="#ffffff"/>
+    <text x="88" y="156" fill="#142d3f" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">Exercicio 3</text>
+    <text x="88" y="204" fill="#1b2630" font-family="Arial, Helvetica, sans-serif" font-size="24">Calculo de peso ideal</text>
+    <rect x="88" y="226" width="230" height="44" rx="5" fill="#ffffff" stroke="#8fa2ad"/>
+    <text x="106" y="254" fill="#1b2630" font-family="Arial, Helvetica, sans-serif" font-size="21">175</text>
+    <circle cx="104" cy="298" r="8" fill="#142d3f"/>
+    <text x="122" y="304" fill="#1b2630" font-family="Arial, Helvetica, sans-serif" font-size="18">Masculino</text>
+    <circle cx="242" cy="298" r="8" fill="#ffffff" stroke="#8fa2ad"/>
+    <text x="260" y="304" fill="#1b2630" font-family="Arial, Helvetica, sans-serif" font-size="18">Feminino</text>
+    <rect x="384" y="276" width="210" height="42" rx="5" fill="#142d3f"/>
+    <text x="405" y="303" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Calcular peso ideal</text>
+    <rect x="628" y="260" width="390" height="58" rx="5" fill="#e7f3f1" stroke="#b9d8d4"/>
+    <text x="648" y="294" fill="#142d3f" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Peso ideal: 68.95 kg</text>
+    <rect x="54" y="326" width="1092" height="340" fill="#f8fafb" stroke="#c7d2da"/>
+    <rect x="54" y="326" width="1092" height="36" fill="#edf1f5"/>
+    <text x="80" y="350" fill="#1b2630" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Sources</text>
+    <rect x="54" y="362" width="250" height="304" fill="#ffffff" stroke="#d7e0e5"/>
+    <text x="82" y="399" fill="#5e6a72" font-family="Consolas, monospace" font-size="17">ex3</text>
+    <text x="106" y="430" fill="#142d3f" font-family="Consolas, monospace" font-size="17">index.html</text>
+    <rect x="304" y="362" width="590" height="304" fill="#ffffff" stroke="#d7e0e5"/>
+    <rect x="304" y="490" width="590" height="34" fill="#dff2c6"/>
+    <text x="326" y="396" fill="#80909a" font-family="Consolas, monospace" font-size="18">63</text>
+    <text x="368" y="396" fill="#1d5f9d" font-family="Consolas, monospace" font-size="18">let campoAltura = document.querySelector("#altura");</text>
+    <text x="326" y="430" fill="#80909a" font-family="Consolas, monospace" font-size="18">64</text>
+    <text x="368" y="430" fill="#1d5f9d" font-family="Consolas, monospace" font-size="18">let altura = parseInt(campoAltura.value, 10);</text>
+    <text x="326" y="464" fill="#80909a" font-family="Consolas, monospace" font-size="18">65</text>
+    <circle cx="352" cy="458" r="7" fill="#2d75da"/>
+    <text x="368" y="464" fill="#1d5f9d" font-family="Consolas, monospace" font-size="18">let campoSexo = document.querySelector('input[name="sexo"]:checked');</text>
+    <text x="326" y="508" fill="#80909a" font-family="Consolas, monospace" font-size="18">73</text>
+    <text x="368" y="508" fill="#1d5f9d" font-family="Consolas, monospace" font-size="18">pesoIdeal = 52 + (0.75 * (altura - 152.4));</text>
+    <text x="326" y="542" fill="#80909a" font-family="Consolas, monospace" font-size="18">78</text>
+    <text x="368" y="542" fill="#1d5f9d" font-family="Consolas, monospace" font-size="18">parResultado.textContent = `Para ${altura} cm ...`;</text>
+    <rect x="894" y="362" width="252" height="304" fill="#ffffff"/>
+    <text x="918" y="400" fill="#142d3f" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Scope</text>
+    <text x="918" y="436" fill="#1b2630" font-family="Consolas, monospace" font-size="16">altura: 175</text>
+    <text x="918" y="466" fill="#1b2630" font-family="Consolas, monospace" font-size="16">sexo: masculino</text>
+    <text x="918" y="496" fill="#1b2630" font-family="Consolas, monospace" font-size="16">pesoIdeal: 68.95</text>
+    <text x="918" y="542" fill="#142d3f" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Call Stack</text>
+    <text x="918" y="576" fill="#1b2630" font-family="Consolas, monospace" font-size="16">botaoCalcular.onclick</text>
+</svg>

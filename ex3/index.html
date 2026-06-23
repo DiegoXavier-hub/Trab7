@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Exercicio 3 do Trabalho 7 com calculo de peso ideal usando JavaScript.">
+    <title>Exercicio 3 - Peso Ideal</title>
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div>
+                <h1>Exercicio 3</h1>
+                <p>Calculo de peso ideal</p>
+            </div>
+            <a class="back-link" href="../">Voltar</a>
+        </div>
+    </header>
+
+    <main class="container exercise-main">
+        <section class="work-panel" aria-labelledby="calculator-title">
+            <h2 id="calculator-title">Informe os dados</h2>
+            <div class="field">
+                <label for="altura">Altura em centimetros</label>
+                <input id="altura" type="number" min="1" step="1" value="175">
+            </div>
+
+            <fieldset>
+                <legend>Sexo</legend>
+                <div class="radio-options">
+                    <label>
+                        <input type="radio" name="sexo" value="masculino" checked>
+                        Masculino
+                    </label>
+                    <label>
+                        <input type="radio" name="sexo" value="feminino">
+                        Feminino
+                    </label>
+                </div>
+            </fieldset>
+
+            <button id="calcular" type="button">Calcular peso ideal</button>
+            <p id="resultado" aria-live="polite"></p>
+
+            <p class="formula">Masculino: 52 + (0.75 &times; (altura - 152.4))<br>Feminino: 52 + (0.67 &times; (altura - 152.4))</p>
+        </section>
+
+        <section class="debug-panel" aria-labelledby="debug-title">
+            <h2 id="debug-title">Registro de depuracao</h2>
+            <img class="debug-image" src="../img/debug-ex3.svg" alt="Captura da calculadora de peso ideal em modo de depuracao no navegador">
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Trabalho 7 - Exercicio 3</p>
+    </footer>
+
+    <script>
+        const botaoCalcular = document.querySelector("#calcular");
+        botaoCalcular.onclick = function () {
+            let campoAltura = document.querySelector("#altura");
+            let altura = parseInt(campoAltura.value, 10);
+            let campoSexo = document.querySelector('input[name="sexo"]:checked');
+            let parResultado = document.querySelector("#resultado");
+
+            if (Number.isNaN(altura) || altura <= 0) {
+                parResultado.textContent = "Informe uma altura valida em centimetros.";
+                return;
+            }
+
+            let pesoIdeal;
+            if (campoSexo.value === "masculino") {
+                pesoIdeal = 52 + (0.75 * (altura - 152.4));
+            } else {
+                pesoIdeal = 52 + (0.67 * (altura - 152.4));
+            }
+
+            parResultado.textContent = `Para ${altura} cm e sexo ${campoSexo.value}, o peso ideal e ${pesoIdeal.toFixed(2)} kg.`;
+        };
+    </script>
+</body>
+</html>
